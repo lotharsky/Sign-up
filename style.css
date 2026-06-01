@@ -91,7 +91,68 @@ h2:last-child {
     padding-top: 20px;
 }
 
-label, input {
+.form-group {
     display: flex;
+    flex-direction: column;
 }
 
+.form-group input {
+    width: 300px;
+    height: 25px;
+    font-size: 1rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 60px;
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+#createAccount-btn {
+    width: 200px;
+    height: 50px;
+    background-color: #596D48;
+    color: white;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 1px solid white;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    box-shadow: 0 4px 10px -4px gray;
+
+    margin: 20px;
+}
+
+#footer {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+#createAccount-btn:active {
+    background-color: #2b3c2d;
+}
+
+#footer p {
+    padding-left: 20px;
+    font-size: 1.2rem;
+}
+
+#footer span {
+    color: #596D48;
+    cursor: pointer;
+}
+
+#password:user-invalid,
+#cPassword:user-invalid  {
+    border: 2px solid red;
+}
